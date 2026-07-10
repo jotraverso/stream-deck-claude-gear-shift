@@ -177,7 +177,7 @@ export class UsageMonitor extends SingletonAction<UsageSettings> {
 			percent: `${Math.round(display === "used" ? used : remaining)}%`,
 			countdown: expired || Number.isNaN(msLeft) ? "—" : formatCountdown(msLeft),
 			fraction: remaining / 100,
-			accent: usageAccent(remaining),
+			accent: usageAccent(used),
 		};
 	}
 }

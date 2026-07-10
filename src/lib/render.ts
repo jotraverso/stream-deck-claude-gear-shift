@@ -78,10 +78,10 @@ export function renderUsageKey(face: UsageFace): string {
 	return `data:image/svg+xml,${encodeURIComponent(svg)}`;
 }
 
-/** Green while plenty remains, amber when tight, red when nearly spent. */
-export function usageAccent(remainingPct: number): string {
-	if (remainingPct <= 10) return "#e8564c";
-	if (remainingPct <= 25) return "#f5c84b";
+/** Color by consumption: green < 50 %, orange 50–90 %, red > 90 % used. */
+export function usageAccent(usedPct: number): string {
+	if (usedPct > 90) return "#e8564c";
+	if (usedPct >= 50) return "#e8944c";
 	return "#4cc47f";
 }
 
