@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<script src="https://sdpi-components.dev/releases/v4/sdpi-components.js"></script>
+</head>
+<body>
+	<sdpi-item label="Account">
+		<sdpi-select setting="account" default="auto" datasource="getAccounts" loading="Loading accounts…"></sdpi-select>
+	</sdpi-item>
+	<sdpi-item label="Limit window">
+		<sdpi-select setting="window" default="five_hour">
+			<option value="five_hour">5-hour session limit</option>
+			<option value="seven_day">7-day limit</option>
+		</sdpi-select>
+	</sdpi-item>
+	<sdpi-item label="Percentage">
+		<sdpi-select setting="display" default="remaining">
+			<option value="remaining">Show remaining %</option>
+			<option value="used">Show used %</option>
+		</sdpi-select>
+	</sdpi-item>
+	<sdpi-item label="Notes">
+		<sdpi-textarea disabled rows="3"
+			value="Data comes from the Claude Code statusline (updated on each assistant message), so the percentage refreshes while Claude is in use. The countdown to the reset ticks on its own. Press the key to peek at the other window for a few seconds. Accounts map to Claude Code installs (~/.claude, ~/.claude-insiders); 'Auto' follows whichever was active most recently."></sdpi-textarea>
+	</sdpi-item>
+</body>
+</html>

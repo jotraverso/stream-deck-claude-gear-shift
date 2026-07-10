@@ -1,0 +1,24 @@
+{
+  "name": "stream-deck-claude-gearshift",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stream Deck plugin to switch Claude Code model and reasoning effort in the active VSCode conversation, with live state on the keys.",
+  "scripts": {
+    "build": "esbuild src/plugin.ts --bundle --platform=node --format=cjs --target=node20 --outfile=com.redk.claude-gearshift.sdPlugin/bin/plugin.js",
+    "watch": "npm run build -- --watch",
+    "typecheck": "tsc --noEmit",
+    "link": "streamdeck link com.redk.claude-gearshift.sdPlugin",
+    "restart": "pkill -f 'claude-gearshift.sdPlugin/bin/plugin.js' || true; sleep 1; streamdeck restart com.redk.claude-gearshift",
+    "deploy": "npm run build && npm run restart",
+    "validate": "streamdeck validate com.redk.claude-gearshift.sdPlugin"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^1.4.0"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.6.0",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}

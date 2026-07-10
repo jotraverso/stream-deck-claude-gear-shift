@@ -1,0 +1,73 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.redk.claude-gearshift",
+  "Name": "Claude Gearshift",
+  "Version": "0.1.0.0",
+  "Author": "REDK Engineering",
+  "Description": "Switch the Claude Code model and reasoning effort of the active VSCode conversation, with live state shown on the keys.",
+  "Icon": "imgs/plugin-icon",
+  "CategoryIcon": "imgs/category-icon",
+  "Category": "Claude Gearshift",
+  "CodePath": "bin/plugin.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.5"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    }
+  ],
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "enabled"
+  },
+  "Actions": [
+    {
+      "UUID": "com.redk.claude-gearshift.model",
+      "Name": "Model",
+      "Tooltip": "Shows the current Claude Code model. Press to switch model in the active VSCode conversation.",
+      "Icon": "imgs/model-action",
+      "PropertyInspectorPath": "ui/model.html",
+      "Controllers": ["Keypad"],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/model-key",
+          "TitleAlignment": "middle"
+        }
+      ]
+    },
+    {
+      "UUID": "com.redk.claude-gearshift.effort",
+      "Name": "Effort",
+      "Tooltip": "Shows the current Claude Code reasoning effort. Press to change effort in the active VSCode conversation.",
+      "Icon": "imgs/effort-action",
+      "PropertyInspectorPath": "ui/effort.html",
+      "Controllers": ["Keypad"],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/effort-key",
+          "TitleAlignment": "middle"
+        }
+      ]
+    },
+    {
+      "UUID": "com.redk.claude-gearshift.usage",
+      "Name": "Usage Limit",
+      "Tooltip": "Shows how much of the Claude Code rate limit remains and the time until it resets. Press to peek at the other window (5h/7d).",
+      "Icon": "imgs/usage-action",
+      "PropertyInspectorPath": "ui/usage.html",
+      "Controllers": ["Keypad"],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/usage-key",
+          "TitleAlignment": "middle"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+  <rect width="144" height="144" rx="20" fill="#171923"/>
+  <rect x="10" y="10" width="124" height="124" rx="14" fill="#1e2130"/>
+  <text x="72" y="40" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5" fill="#8a8fa3" text-anchor="middle">MODEL</text>
+  <text x="72" y="88" font-family="Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#eceef5" text-anchor="middle">…</text>
+</svg>

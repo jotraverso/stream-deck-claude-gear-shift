@@ -1,0 +1,5 @@
+node_modules/
+com.redk.claude-gearshift.sdPlugin/bin/
+com.redk.claude-gearshift.sdPlugin/logs/
+*.log
+.DS_Store

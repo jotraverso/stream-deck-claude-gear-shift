@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<script src="https://sdpi-components.dev/releases/v4/sdpi-components.js"></script>
+</head>
+<body>
+	<sdpi-item label="Behavior">
+		<sdpi-select setting="behavior" default="cycle">
+			<option value="cycle">Cycle through effort levels</option>
+			<option value="set">Switch to a specific effort</option>
+		</sdpi-select>
+	</sdpi-item>
+	<sdpi-item label="Effort levels">
+		<sdpi-textfield setting="efforts" placeholder="low, medium, high, xhigh, max"></sdpi-textfield>
+	</sdpi-item>
+	<sdpi-item label="Specific effort">
+		<sdpi-select setting="target">
+			<option value="low">low</option>
+			<option value="medium">medium</option>
+			<option value="high">high</option>
+			<option value="xhigh">xhigh</option>
+			<option value="max">max</option>
+		</sdpi-select>
+	</sdpi-item>
+	<sdpi-item label="Target app">
+		<sdpi-select setting="app" default="auto">
+			<option value="auto">Auto (frontmost editor)</option>
+			<option value="Visual Studio Code">Visual Studio Code</option>
+			<option value="Visual Studio Code - Insiders">VS Code - Insiders</option>
+			<option value="Cursor">Cursor</option>
+		</sdpi-select>
+	</sdpi-item>
+	<sdpi-item label="Focus panel">
+		<sdpi-checkbox setting="focusFirst" default="true"
+			label="Send ⌘⎋ to focus Claude Code before typing"></sdpi-checkbox>
+	</sdpi-item>
+	<sdpi-item label="Notes">
+		<sdpi-textarea disabled rows="3"
+			value="Levels are passed to /effort (valid: low, medium, high, xhigh, max; some models don't support effort). Repeated presses step through the list; the command is sent once you stop pressing. Turn off 'Focus panel' if the Claude panel already has focus — ⌘⎋ toggles focus."></sdpi-textarea>
+	</sdpi-item>
+</body>
+</html>

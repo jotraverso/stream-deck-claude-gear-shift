@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<script src="https://sdpi-components.dev/releases/v4/sdpi-components.js"></script>
+</head>
+<body>
+	<sdpi-item label="Behavior">
+		<sdpi-select setting="behavior" default="cycle">
+			<option value="cycle">Cycle through model list</option>
+			<option value="set">Switch to a specific model</option>
+		</sdpi-select>
+	</sdpi-item>
+	<sdpi-item label="Model list">
+		<sdpi-textarea setting="models" rows="5"
+			placeholder="haiku|Haiku&#10;sonnet|Sonnet&#10;opus|Opus&#10;fable|Fable 5"></sdpi-textarea>
+	</sdpi-item>
+	<sdpi-item label="Specific model">
+		<sdpi-textfield setting="target" placeholder="e.g. sonnet or claude-fable-5[1m]"></sdpi-textfield>
+	</sdpi-item>
+	<sdpi-item label="Target app">
+		<sdpi-select setting="app" default="auto">
+			<option value="auto">Auto (frontmost editor)</option>
+			<option value="Visual Studio Code">Visual Studio Code</option>
+			<option value="Visual Studio Code - Insiders">VS Code - Insiders</option>
+			<option value="Cursor">Cursor</option>
+		</sdpi-select>
+	</sdpi-item>
+	<sdpi-item label="Focus panel">
+		<sdpi-checkbox setting="focusFirst" default="true"
+			label="Send ⌘⎋ to focus Claude Code before typing"></sdpi-checkbox>
+	</sdpi-item>
+	<sdpi-item label="Notes">
+		<sdpi-textarea disabled rows="4"
+			value="Cycle mode: one model per line as value|Label. Values are passed to /model, so aliases (sonnet), full ids, and bracket syntax (opus[1m]) all work. Repeated presses step through the list; the command is sent once you stop pressing. Turn off 'Focus panel' if the Claude panel already has focus — ⌘⎋ toggles focus."></sdpi-textarea>
+	</sdpi-item>
+</body>
+</html>
